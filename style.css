@@ -1,0 +1,48 @@
+
+/* Centrado total de la tarjeta en la pantalla */
+body {
+    background-color: #f4f5f6; /* Un gris azulado suave para el fondo */
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* El "Cuadro" o Tarjeta blanca */
+.main-card {
+    background-color: rgb(253, 248, 248);
+    max-width: 450px;
+    width: 90%;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1); /* Sombra elegante */
+    border: 1px solid #e0e0e0;
+}
+
+/* Estilo para el área donde sale la excusa */
+.excuse-box {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    border: 1px dashed #ccc;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#excuse {
+    font-size: 1.1rem;
+    color: #211d1d;
+    font-style: italic;
+}
+
+/* Efecto opcional para el botón */
+#generateBtn:hover {
+    transform: scale(1.05);
+    transition: 0.2s;
+}
